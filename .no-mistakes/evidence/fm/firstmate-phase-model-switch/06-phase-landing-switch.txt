@@ -1,0 +1,10 @@
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /private/var/folders/4q/y5zjjxv55t5f5zl741zhy3_00000gn/T/fm-lab.UCan1n
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /private/var/folders/4q/y5zjjxv55t5f5zl741zhy3_00000gn/T/fm-lab.UCan1n
+notice: ph1 ships mode=local-only while the standing posture for project is no-mistakes - less rigor than the captain's standing posture; proceed only on a current explicit captain instruction or an intake judgment you can state
+relaunched ph1 harness=claude from=claude model=haiku effort=low backend=tmux endpoint=primary:fm-ph1 worktree=/Users/norman/.treehouse/project-12f3bb/1/project
+phase-switched ph1 phase=landing model=haiku effort=low session=aa90258f-ea28-42eb-92d1-1f6f596d223b
+
+real	0m7.326s
+user	0m1.164s
+sys	0m1.424s
+rc=0

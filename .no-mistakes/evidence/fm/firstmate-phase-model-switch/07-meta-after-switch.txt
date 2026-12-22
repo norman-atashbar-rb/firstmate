@@ -1,0 +1,17 @@
+window=primary:fm-ph1
+endpoint_task_id=ph1
+worktree=/Users/norman/.treehouse/project-12f3bb/1/project
+project=/private/var/folders/4q/y5zjjxv55t5f5zl741zhy3_00000gn/T/fm-lab.UCan1n/w/project
+harness=claude
+approval_mode=bypass
+kind=ship
+mode=local-only
+yolo=off
+branch=fm/ph1
+tasktmp=/tmp/fm-ph1
+model=haiku
+effort=low
+busy_gen=g1797908997.87137.30544
+spawn_gen=s1797908997.86017.21357
+control_relaunch_tx=84987.20261222T030956Z.18170
+model_phase=landing

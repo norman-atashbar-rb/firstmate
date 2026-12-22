@@ -1,0 +1,24 @@
+
+
+⏺ Background command "Sleep for 40 seconds" completed (exit code 0)
+
+⏺ slept
+
+✻ Baked for 1s · done 2:09 PM
+
+❯ : Firstmate operational input waiting: read
+  '/private/var/folders/4q/y5zjjxv55t5f5zl741zhy3_00000gn/T/fm-lab.UCan1n/state
+  /operational-inbox/1797908997-cac73ca47217b4f9.msg' and handle its contents
+  as Firstmate operational input.
+
+  Reading /private/var/folders/4q/y5zjjxv55t5f5zl741zhy3_00000gn/T/fm-lab.UCan1n
+  /state/operational-inbox/1797908997-cac73ca47217b4f9.msg
+  ⎿  /private/var/folders/4q/y5zjjxv55t5f5zl741zhy3_00000gn/T/fm-lab.UCan1n/stat
+     e/operational-inbox/1797908997-cac73ca47217b4f9.msg
+
+✶ Nesting… (4s · ↓ 159 tokens · thinking)
+  tmux focus-events off · add 'set -g focus-events on' to ~/.tmux.conf and re…
+────────────────────────────────────────────────────────────────────────────────
+❯ 
+────────────────────────────────────────────────────────────────────────────────
+  ⏵⏵ bypass permissions on (shift+tab to cycle) · esc to interrupt · ← for ag…

@@ -1,0 +1,67 @@
+treehouse get
+Running extra profile configuration for Redbelly...
+
+         '--'
+     ____(oo)
+   /(    (__)
+  * ||--||    Moo!
+
+
+✔ /private/var/folders/4q/y5zjjxv55t5f5zl741zhy3_00000gn/T/fm-lab.UCan1n/w/proje
+ct [main L|✔]
+14:08 $ treehouse get
+🌳 Setting up worktree...
+🌳 Entered worktree at ~/.treehouse/project-12f3bb/1/project. Type 'exit' to ret
+urn.
+Running extra profile configuration for Redbelly...
+
+         '--'
+     ____(oo)
+   /(    (__)
+  * ||--||    Moo!
+
+
+✔ ~/.treehouse/project-12f3bb/1/project [:9752682|✔]
+14:08 $ cd -- '/Users/norman/.treehouse/project-12f3bb/1/project'
+✔ ~/.treehouse/project-12f3bb/1/project [:9752682|✔]
+14:08 $ export GOTMPDIR=/tmp/fm-ph1/gotmp
+export COMPACT_ADVISER_DISABLE=1
+export FM_TASK_ID=ph1
+export FM_HOME='/private/var/folders/4q/y5zjjxv55t5f5zl741zhy3_00000gn/T/fm-lab.
+UCan1n'
+✔ ~/.treehouse/project-12f3bb/1/project [:9752682|✔]
+14:08 $ export COMPACT_ADVISER_DISABLE=1
+✔ ~/.treehouse/project-12f3bb/1/project [:9752682|✔]
+14:08 $ export FM_TASK_ID=ph1
+✔ ~/.treehouse/project-12f3bb/1/project [:9752682|✔]
+14:08 $ export FM_HOME='/private/var/folders/4q/y5zjjxv55t5f5zl741zhy3_00000gn/T
+/fm-lab.UCan1n'
+. '/tmp/fm-ph1+814c1f23d4f1510772d5e940be81c48f31c817d8ed85e759103b63d7b722f133/
+launch.s1797908910.63883.23696.sh'✔ ~/.treehouse/project-12f3bb/1/project [:9752
+682|✔]
+14:08 $ . '/tmp/fm-ph1+814c1f23d4f1510772d5e940be81c48f31c817d8ed85e759103b63d7b
+722f133/launch.s1797908910.63883.23696.sh'
+
+❯ : Firstmate operational input waiting: read
+  '/private/var/folders/4q/y5zjjxv55t5f5zl741zhy3_00000gn/T/fm-lab.UCan1n/state
+  /operational-inbox/1797908997-cac73ca47217b4f9.msg' and handle its contents
+  as Firstmate operational input.
+
+  Searched for 1 pattern, read 1 file, ran 1 shell command
+
+⏺ Inbox is empty. Ready with codeword PELICAN-42, waiting idle for further
+  messages.
+
+✻ Baked for 14s · done 2:10 PM
+
+❯ Without reading any file, what was the codeword for this task that you were
+  given at the start of this conversation? Reply with just the codeword.
+
+⏺ PELICAN-42
+
+✻ Brewed for 2s · done 2:10 PM
+                               Update available! Run: brew upgrade claude-code
+────────────────────────────────────────────────────────────────────────────────
+❯ 
+────────────────────────────────────────────────────────────────────────────────
+  ⏵⏵ bypass permissions on (shift+tab to cycle) · ← for agents

@@ -1,0 +1,3 @@
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /private/var/folders/4q/y5zjjxv55t5f5zl741zhy3_00000gn/T/fm-lab.UCan1n
+error: task ph1 is not proven idle (busy state: busy claude-hook); a phase switch never interrupts a turn, so retry once the worker's turn has ended
+rc=1

@@ -1,0 +1,24 @@
+
+
+✻ Brewed for 5s · done 2:08 PM
+
+❯ Use the Bash tool to run exactly: sleep 40 . Then reply with the single word
+  slept.
+
+  Ran 2 shell commands
+
+⏺ The sleep 40 was blocked as a standalone foreground call, so I started it in
+  the background instead. I'll reply "slept" when it finishes.
+
+✻ Cooked for 9s · done 2:09 PM
+
+⏺ Background command "Sleep for 40 seconds" completed (exit code 0)
+
+⏺ slept
+
+✻ Baked for 1s · done 2:09 PM
+                               Update available! Run: brew upgrade claude-code
+────────────────────────────────────────────────────────────────────────────────
+❯ 
+────────────────────────────────────────────────────────────────────────────────
+  ⏵⏵ bypass permissions on (shift+tab to cycle) · ← for agents
